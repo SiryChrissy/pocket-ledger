@@ -1,0 +1,12 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# 个人数据，不上传
+data/ledger.json
